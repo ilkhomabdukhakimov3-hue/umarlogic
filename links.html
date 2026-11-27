@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Umar Logic — ссылки</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:ital,wght@1,800&display=swap">
+<style>
+:root {
+  --bg: #050a18;
+  --fg: #eef2fb;
+  --muted: #9aa8c4;
+  --line: rgba(140, 170, 255, .18);
+  --card: rgba(16, 24, 48, .86);
+  --btn: #2a3556;
+  --btn-hover: #38476f;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  background:
+    radial-gradient(60vmax 40vmax at 0% 0%, rgba(21, 70, 214, .45), transparent 60%),
+    radial-gradient(50vmax 40vmax at 100% 100%, rgba(11, 47, 143, .55), transparent 60%),
+    var(--bg);
+  background-attachment: fixed;
+  color: var(--fg);
+  font-family: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 17px;
+  line-height: 1.4;
+  padding: max(24px, env(safe-area-inset-top)) 16px max(32px, env(safe-area-inset-bottom));
+  display: flex;
+  justify-content: center;
+}
+.page { width: 100%; max-width: 480px; }
+.lang { display: flex; justify-content: flex-end; margin-bottom: 8px; }
+.lang div { display: flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.lang button { background: transparent; color: var(--muted); border: 0; font: 600 .8rem "Barlow", sans-serif; letter-spacing: .06em; padding: 8px 12px; cursor: pointer; }
+.lang button[aria-pressed="true"] { background: #2f6bff; color: #fff; }
+header { text-align: center; margin-bottom: 22px; }
+.logo { width: 112px; height: 112px; border-radius: 50%; display: block; margin: 0 auto 14px; box-shadow: 0 0 50px rgba(47, 107, 255, .45); object-fit: cover; }
+h1 { margin: 0 0 4px; font-family: "Barlow Condensed", "Arial Narrow", Impact, sans-serif; font-style: italic; font-weight: 800; font-size: 2.2rem; letter-spacing: .02em; text-transform: uppercase; }
+h1 b { color: #6f9bff; font-weight: 800; }
+.sub { margin: 0; color: var(--muted); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 4px 18px; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+.row { display: flex; align-items: center; gap: 14px; padding: 14px 0; text-decoration: none; color: var(--fg); border-bottom: 1px solid var(--line); }
+.row:last-child { border-bottom: 0; }
+.ico { flex: none; width: 48px; height: 48px; border-radius: 12px; display: grid; place-items: center; }
+.ico svg { width: 26px; height: 26px; fill: none; stroke: #fff; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.name { flex: 1; min-width: 0; font-weight: 600; font-size: 1.12rem; overflow-wrap: anywhere; }
+.name small { display: block; font-weight: 400; font-size: .85rem; color: var(--muted); }
+.go { flex: none; background: var(--btn); color: #fff; font-weight: 600; font-size: .95rem; padding: 11px 16px; border-radius: 6px; transition: background .15s ease; }
+.row:hover .go, .row:focus-visible .go { background: var(--btn-hover); }
+.row:focus-visible { outline: 2px solid #f4b72c; outline-offset: 2px; border-radius: 8px; }
+.wa { background: #25d366; }
+.tg { background: #2aa3e6; }
+.ch { background: #1b6fd1; }
+.ig { background: linear-gradient(45deg, #f9a03c, #e1306c 55%, #833ab4); }
+.web { background: #2f6bff; }
+.call { background: #3b4a73; }
+footer { text-align: center; color: var(--muted); font-size: .85rem; margin-top: 18px; }
+@media (max-width: 380px) { .go { padding: 10px 12px; font-size: .88rem; } .ico { width: 42px; height: 42px; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="lang"><div role="group" aria-label="Language">
+    <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+    <button type="button" data-lang="uz" aria-pressed="false">UZ</button>
+  </div></div>
+
+  <header>
+    <img class="logo" src="logo.jpg" alt="Umar Logic" width="112" height="112">
+    <h1>Umar <b>Logic</b></h1>
+    <p class="sub" data-i18n="sub">Европейские грузовики · Польша</p>
+  </header>
+
+  <nav class="card" aria-label="Links">
+    <a class="row" href="https://wa.me/48572077144" target="_blank" rel="noopener">
+      <span class="ico wa"><svg viewBox="0 0 24 24"><path d="M4 20l1.2-4A8 8 0 1112 20a8 8 0 01-3.8-1z"/><path d="M9 9c0 3 3 6 6 6l1-1.5-2-1-1 .7c-1-.4-1.8-1.200-2.200-2.200l.7-1-1-2z"/></svg></span>
+      <span class="name">WhatsApp<small>+48 572 077 144</small></span>
+      <span class="go" data-i18n="write">Написать</span>
+    </a>
+    <a class="row" href="https://t.me/Xayrullopolska" target="_blank" rel="noopener">
+      <span class="ico tg"><svg viewBox="0 0 24 24"><path d="M21 4L3 11l6 2 2 6 3-4 5 3z"/><path d="M9 13l8-6"/></svg></span>
+      <span class="name">Telegram<small>@Xayrullopolska</small></span>
+      <span class="go" data-i18n="write">Написать</span>
+    </a>
+    <a class="row" href="https://t.me/umarlogic_eu" target="_blank" rel="noopener">
+      <span class="ico ch"><svg viewBox="0 0 24 24"><path d="M4 12v-1.500a1 1 0 011.300-1L18 5v14L5.300 14.500a1 1 0 01-1.300-1z"/><path d="M8 15l1 4"/></svg></span>
+      <span class="name"><span data-i18n="chan">Telegram-канал</span><small>@umarlogic_eu</small></span>
+      <span class="go" data-i18n="sub_btn">Подписаться</span>
+    </a>
+    <a class="row" href="https://www.instagram.com/umarlogic.eu" target="_blank" rel="noopener">
+      <span class="ico ig"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.600"/><circle cx="16.800" cy="7.200" r=".5"/></svg></span>
+      <span class="name">Instagram<small>@umarlogic.eu</small></span>
+      <span class="go" data-i18n="open">Открыть</span>
+    </a>
+    <a class="row" href="https://ilkhomabdukhakimov3-hue.github.io/umarlogic/" target="_blank" rel="noopener">
+      <span class="ico web"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.600 3.800 5.600 3.800 9S14.500 18.400 12 21c-2.500-2.600-3.800-5.600-3.800-9S9.500 5.600 12 3z"/></svg></span>
+      <span class="name"><span data-i18n="site">Наш сайт</span><small data-i18n="site_s">Каталог и условия</small></span>
+      <span class="go" data-i18n="open">Открыть</span>
+    </a>
+    <a class="row" href="tel:+48572077144">
+      <span class="ico call"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></span>
+      <span class="name"><span data-i18n="call">Позвонить</span><small>+48 572 077 144</small></span>
+      <span class="go" data-i18n="callbtn">Звонок</span>
+    </a>
+  </nav>
+
+  <footer>Poland, Częstochowa · Buy · Sell · Deliver</footer>
+</div>
+
+<script>
+(function () {
+  var T = {
+    ru: { sub: "Европейские грузовики · Польша", write: "Написать", chan: "Telegram-канал", sub_btn: "Подписаться", open: "Открыть", site: "Наш сайт", site_s: "Каталог и условия", call: "Позвонить", callbtn: "Звонок" },
+    uz: { sub: "Yevropa yuk mashinalari · Polsha", write: "Yozish", chan: "Telegram kanal", sub_btn: "Obuna bo'lish", open: "Ochish", site: "Saytimiz", site_s: "Katalog va shartlar", call: "Qo'ng'iroq qilish", callbtn: "Qo'ng'iroq" }
+  };
+  function apply(l) {
+    document.documentElement.lang = l;
+    document.querySelectorAll("[data-i18n]").forEach(function (el) {
+      var v = T[l][el.getAttribute("data-i18n")]; if (v) el.textContent = v;
+    });
+    document.querySelectorAll(".lang button").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === l));
+    });
+    try { localStorage.setItem("ul-links-lang", l); } catch (e) {}
+  }
+  document.querySelectorAll(".lang button").forEach(function (b) {
+    b.addEventListener("click", function () { apply(b.getAttribute("data-lang")); });
+  });
+  var s = null; try { s = localStorage.getItem("ul-links-lang"); } catch (e) {}
+  if (s === "uz") apply("uz");
+})();
+</script>
+</body>
+</html>
